@@ -8,71 +8,97 @@ Author: Taufique Raza**
 Question: Select all columns from the movies table
 
 Solution:
+```sql
 SELECT * FROM movies;
+```
 
 Question: Select the title and director from the movies table
 
 Solution:
+```sql
 SELECT title, director FROM movies;
+```
 
 Question: Select the title and year from the movies table
 
 Solution:
+```sql
 SELECT title, year FROM movies;
+```
 
 Question: Select all movies from the year 2000 or later
 
 Solution:
+```sql
 SELECT * FROM movies WHERE year >= 2000;
+```
 
 Question: Select all movies released before the year 2000
 
 Solution:
+```sql
 SELECT title FROM movies WHERE year < 2000;
+```
 
 **Lesson 2: Queries with constraints (Pt. 1)**
 
 Question: Select all movies directed by Wes Anderson
 
 Solution:
+```sql
 SELECT * FROM movies WHERE director = 'Wes Anderson';
+```
 
 Question: Select all movies from the year 1995
 
 Solution:
+```sql
 SELECT * FROM movies WHERE year = 1995;
+```
 
 Question: Select all movies after 1999
 
 Solution:
+```sql
 SELECT * FROM movies WHERE year > 1999;
+```
 
 Question: Select all movies produced by Pixar Animation Studios
 
 Solution:
+```sql
 SELECT * FROM movies WHERE studio = 'Pixar Animation Studios';
+```
 
 **Lesson 3: Queries with constraints (Pt. 2)**
 
 Question: Select all movies not directed by Wes Anderson
 
 Solution:
+```sql
 SELECT * FROM movies WHERE director != 'Wes Anderson';
+```
 
 Question: Select movies from years 1985, 1995, or 2005
 
 Solution:
+```sql
 SELECT * FROM movies WHERE year IN (1985, 1995, 2005);
+```
 
 Question: Select movies released before 1985 or after 2005
 
 Solution:
+```sql
 SELECT * FROM movies WHERE year < 1985 OR year > 2005;
+```
 
 Question: Select movies with "Toy" in the title
 
 Solution:
+```sql
 SELECT * FROM movies WHERE title LIKE '%Toy%';
+```
 
 **Lesson 4: Filtering and sorting Query results**
 
